@@ -33,36 +33,12 @@ MongoDB is a source-available cross-platform document-oriented database program.
 •	Or get started right away with a MongoDB cloud service at https://www.mongodb.com/cloud/atlas.
 II. Analyze and design:
 1. Use case diagram
- 
-
-
-
-
-
-
-
+![image](https://user-images.githubusercontent.com/72264448/162233148-d24b74c3-54e9-4d0f-bf4c-c714e24c3a47.png)
 2.Class diagram
- 
-
-
-
-
+![image](https://user-images.githubusercontent.com/72264448/162233218-ed4e89ea-c170-414b-90fe-0ea354a7694d.png)
 3.Entity relationship diagram(ERD)
-
-
-
- 
-
-
-
-
-
-
-
-
-
-
+![image](https://user-images.githubusercontent.com/72264448/162233274-a983f74a-87f7-4299-b1eb-ddbe1625f9b3.png)
 4. Sequence diagram
- 
+![image](https://user-images.githubusercontent.com/72264448/162233326-e05529ce-d5c2-4f23-9826-b32779b3b2b9.png)
 
 
