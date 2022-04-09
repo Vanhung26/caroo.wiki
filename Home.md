@@ -42,3 +42,4 @@ II. Analyze and design:
 ![image](https://user-images.githubusercontent.com/72264448/162233326-e05529ce-d5c2-4f23-9826-b32779b3b2b9.png)
 
 
+![image](https://user-images.githubusercontent.com/91677255/162554273-eaf2e0f6-b73b-427c-ab1a-2cefc21fdf90.png)
